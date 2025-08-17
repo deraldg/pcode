@@ -1,0 +1,10 @@
+/build/
+/Release/
+/Debug/
+/x64/
+/.vs/
+/CMakeFiles/
+/CMakeCache.txt
+/*.user
+/*.suo
+/*.vcxproj.user
